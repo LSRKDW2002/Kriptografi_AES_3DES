@@ -22,3 +22,10 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+node_modules/
+.vite/
+dist/
+uploads/
+.env
+.DS_Store
